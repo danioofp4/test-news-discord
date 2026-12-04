@@ -167,6 +167,10 @@
     "news:8004": [
       "main",
       "miron"
+    ],
+    "unknown:8015": [
+      "main-unknown",
+      "miron-unknown"
     ]
   }
 }
