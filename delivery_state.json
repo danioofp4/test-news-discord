@@ -187,6 +187,22 @@
     "unknown:8027": [
       "main-unknown",
       "miron-unknown"
+    ],
+    "news:8024": [
+      "main",
+      "miron"
+    ],
+    "news:8025": [
+      "main",
+      "miron"
+    ],
+    "news:8026": [
+      "main",
+      "miron"
+    ],
+    "news:8027": [
+      "main",
+      "miron"
     ]
   }
 }
