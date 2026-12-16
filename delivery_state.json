@@ -211,6 +211,30 @@
     "news:8044": [
       "main",
       "miron"
+    ],
+    "news:8058": [
+      "main",
+      "miron"
+    ],
+    "news:8062": [
+      "main",
+      "miron"
+    ],
+    "news:8063": [
+      "main",
+      "miron"
+    ],
+    "unknown:8064": [
+      "main-unknown",
+      "miron-unknown"
+    ],
+    "news:8065": [
+      "main",
+      "miron"
+    ],
+    "unknown:8068": [
+      "main-unknown",
+      "miron-unknown"
     ]
   }
 }
