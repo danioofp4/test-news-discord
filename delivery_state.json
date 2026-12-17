@@ -235,6 +235,10 @@
     "unknown:8068": [
       "main-unknown",
       "miron-unknown"
+    ],
+    "news:8064": [
+      "main",
+      "miron"
     ]
   }
 }
